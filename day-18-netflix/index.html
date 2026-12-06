@@ -59,20 +59,39 @@
         font-size: 22px;
       }
 
+      @media (max-width:500px) {
+         h1 {
+        font-size: 2rem;
+        line-height: 30px;
+      }
+
+      h3 {
+        font-size: 14px;
+      }
+
+      }
+
       form input {
         padding: 20px;
         border-radius: 10px;
         border: 2px solid black;
         color: black;
         font-size: 22px;
-        width: 90%;
         background-color: rgb(253, 253, 253, 0.4);
       }
       form {
-        width: 50%;
+        width: max(50%, 90%);
+        border: 2px solid red;
         display: flex;
         gap: 5px;
         margin-top: 10px;
+      }
+
+      @media (max-width:500px) {
+        form{
+          display: flex;
+          flex-direction: column;
+        }
       }
 
       .form button {
