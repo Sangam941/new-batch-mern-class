@@ -184,3 +184,56 @@ let a3=[1,2,3]
 let b3 = [4,5,6]
 
 let c3 = [1,2,3,4,5,6]
+
+// 1. create an array with three fruits and print the second fruits.
+// 2. Add "Apple" at the end and "Orange" at the beginning of this array:
+// 	let fruits = ["Mango","Banana"]
+
+// 3.Replace "Banana" with "Orange" in this array.
+// 	let fruits = ["Banana","Mango"]
+
+// 4. Remove the last item from this array using a method:
+// 	let arr = [1,2,3,4,5]
+
+// 5. Insert "Yellow" and "Blue" at index 1 in this array:
+// 	let colors = ["Green","red"]
+
+// 6. Extract only the middle 3 elements from this array
+// 	let items = [1,2,3,4,5,6,7]
+
+// 7. sort this array in alphabetical order and then reverse it:
+// 	let items2 = [1,23,4,55,7,8]
+
+// 8. use map to cube each numbers:
+// 	let arr = [1,2,3,4,5]
+
+// 9. use filter() to keep only numbers divisible by 5.
+// 	let arr2 = [5,2,6,55,60,7]
+
+// 10. use reduce() to find the total multiplication of this array
+// 	let arr = [10,2,4,5]
+
+// 11. use find() to get the first number less than 10:
+// 	let num = [12,34,56,7,88,9]
+
+// 12. use some() to check if any student has scored below 40
+// 	let marks = [45,67,89,30]
+
+// 13. use every() to check if all numbers are even:
+// 	let numbers = [2,4,6,8,12]
+
+// 14. Destructure this array to get firstName and lastName
+// 	let name1 = ["Ram","Prasad","Sharma"]
+// let [x,y,z]= name1
+// console.log(x,z)
+
+// 15. merge two array using spread operator:
+// 	let a = [1,2,4]
+// 	let b = [3,5,6]
+
+// 16. Add "Football" to the start of this array using spread:
+// 	let sports = ["cricket","basketball"]
+
+// 17. clone this array not by reference.
+// 	let arr3 = [1,2,3]
+// let arr4 = [...arr3]
