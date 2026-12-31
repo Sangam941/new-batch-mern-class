@@ -1,7 +1,10 @@
 const form = document.querySelector("form")
 const input = document.querySelector("input")
-const todos = JSON.parse(localStorage.getItem("todos")) || []
+let todos = JSON.parse(localStorage.getItem("todos")) || []
+const ul = document.querySelector("ul")
 
+
+renderTodos()
 // crud
 // create todo
 // read/ render all todos
@@ -30,10 +33,43 @@ form.addEventListener("submit", (e)=>{
         id:Date.now(),
         title: input.value.trim()
     }
-
-    todos.push(newTodo)
+   
+    todos = [...todos, newTodo]
 
     localStorage.setItem("todos", JSON.stringify(todos))
 
+    console.log(todos)
+    renderTodos()
+
     input.value = ""
 })
+
+// render todo/ read operation
+function renderTodos(){
+
+    ul.innerHTML = ""
+
+    todos.forEach((e) => {
+        console.log(e)
+        ul.innerHTML += `<li>
+                        <p>${e.title}</p>
+                        <div onclick="deleteTodo(${e.id})" class="del">Delete</div>
+                    </li>`
+        
+    });
+
+                
+}
+
+// delete
+
+function deleteTodo(id){
+    console.log("deleted")
+    todos = todos.filter((e)=>{
+        return e.id !== id
+    })
+
+    localStorage.setItem("todos", JSON.stringify(todos))
+
+    renderTodos()
+}
